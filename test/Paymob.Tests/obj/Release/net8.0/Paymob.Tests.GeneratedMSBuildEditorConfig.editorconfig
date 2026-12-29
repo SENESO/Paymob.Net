@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Paymob.Tests
-build_property.ProjectDir = /home/hatch/workspace/github-projects/paymob-dotnet/test/Paymob.Tests/
+build_property.ProjectDir = /workspace/inv/Paymob.Net/test/Paymob.Tests/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

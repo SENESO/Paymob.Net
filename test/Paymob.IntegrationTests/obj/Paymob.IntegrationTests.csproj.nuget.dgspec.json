@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/sandbox/projects/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj": {}
+    "/workspace/inv/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj": {}
   },
   "projects": {
-    "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj": {
+    "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj": {
       "version": "1.1.0",
       "restore": {
-        "projectUniqueName": "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj",
+        "projectUniqueName": "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj",
         "projectName": "SENESO.Paymob.Net",
-        "projectPath": "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj",
+        "projectPath": "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj",
         "packagesPath": "/home/sandbox/.nuget/packages/",
-        "outputPath": "/home/sandbox/projects/Paymob.Net/src/Paymob/obj/",
+        "outputPath": "/workspace/inv/Paymob.Net/src/Paymob/obj/",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "configFilePaths": [
@@ -51,11 +51,11 @@
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             },
             "System.Text.Json": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
@@ -81,7 +81,7 @@
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             },
             "NETStandard.Library": {
               "suppressParent": "All",
@@ -91,7 +91,7 @@
             },
             "System.Text.Json": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
@@ -109,14 +109,14 @@
         }
       }
     },
-    "/home/sandbox/projects/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj": {
+    "/workspace/inv/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/sandbox/projects/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj",
+        "projectUniqueName": "/workspace/inv/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj",
         "projectName": "Paymob.IntegrationTests",
-        "projectPath": "/home/sandbox/projects/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj",
+        "projectPath": "/workspace/inv/Paymob.Net/test/Paymob.IntegrationTests/Paymob.IntegrationTests.csproj",
         "packagesPath": "/home/sandbox/.nuget/packages/",
-        "outputPath": "/home/sandbox/projects/Paymob.Net/test/Paymob.IntegrationTests/obj/",
+        "outputPath": "/workspace/inv/Paymob.Net/test/Paymob.IntegrationTests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/sandbox/.nuget/NuGet/NuGet.Config"
@@ -131,8 +131,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj": {
-                "projectPath": "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj"
+              "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj": {
+                "projectPath": "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj"
               }
             }
           }
@@ -154,7 +154,7 @@
           "dependencies": {
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
-              "version": "[18.11.0, )"
+              "version": "[18.13.0, )"
             },
             "NUnit": {
               "target": "Package",
@@ -162,7 +162,7 @@
             },
             "NUnit3TestAdapter": {
               "target": "Package",
-              "version": "[6.3.1, )"
+              "version": "[6.4.0, )"
             }
           },
           "imports": [

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Paymob.IntegrationTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81e723d740a849ac143b4601d764d4a8a937a185")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bcf24138bba308752d6c48691a7969696eea6d3b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Paymob.IntegrationTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Paymob.IntegrationTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

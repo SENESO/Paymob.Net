@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj": {}
+    "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj": {}
   },
   "projects": {
-    "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj": {
+    "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj": {
       "version": "1.1.0",
       "restore": {
-        "projectUniqueName": "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj",
+        "projectUniqueName": "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj",
         "projectName": "SENESO.Paymob.Net",
-        "projectPath": "/home/sandbox/projects/Paymob.Net/src/Paymob/Paymob.csproj",
+        "projectPath": "/workspace/inv/Paymob.Net/src/Paymob/Paymob.csproj",
         "packagesPath": "/home/sandbox/.nuget/packages/",
-        "outputPath": "/home/sandbox/projects/Paymob.Net/src/Paymob/obj/",
+        "outputPath": "/workspace/inv/Paymob.Net/src/Paymob/obj/",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "configFilePaths": [
@@ -51,11 +51,11 @@
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             },
             "System.Text.Json": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
@@ -81,7 +81,7 @@
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             },
             "NETStandard.Library": {
               "suppressParent": "All",
@@ -91,7 +91,7 @@
             },
             "System.Text.Json": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
