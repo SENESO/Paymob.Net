@@ -182,6 +182,15 @@ webhook handling - the SDK's reference implementation, exercising checkout
 sessions, HMAC validation and idempotent order updates the way a merchant
 would.
 
+## Upgrading to 2.0
+
+2.0 changes exactly one type. `IntentionRequest.Items` is now
+`List<IntentionItem>` — `Amount` in cents plus a `Quantity` — instead of
+`List<OrderItem>`, which carried `amount_cents` and described an order
+line rather than an intention line. If you set `Items`, build
+`IntentionItem` instead of `OrderItem`. Nothing else in the API changed:
+every other public member from 1.x is still there.
+
 ## Targets
 
 `netstandard2.0` and `net8.0`. Dependencies: `System.Text.Json` and

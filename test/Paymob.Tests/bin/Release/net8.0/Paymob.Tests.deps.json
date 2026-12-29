@@ -11,8 +11,8 @@
           "Microsoft.NET.Test.Sdk": "18.13.0",
           "NUnit": "4.6.1",
           "NUnit3TestAdapter": "6.4.0",
-          "SENESO.Paymob.Net": "1.1.0",
-          "Paymob": "1.1.0.0"
+          "SENESO.Paymob.Net": "2.0.0",
+          "Paymob": "2.0.0.0"
         },
         "runtime": {
           "Paymob.Tests.dll": {}
@@ -627,23 +627,23 @@
           }
         }
       },
-      "SENESO.Paymob.Net/1.1.0": {
+      "SENESO.Paymob.Net/2.0.0": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16",
           "System.Text.Json": "10.0.16"
         },
         "runtime": {
           "Paymob.dll": {
-            "assemblyVersion": "1.1.0",
-            "fileVersion": "1.1.0.0"
+            "assemblyVersion": "2.0.0",
+            "fileVersion": "2.0.0.0"
           }
         }
       },
-      "Paymob/1.1.0.0": {
+      "Paymob/2.0.0.0": {
         "runtime": {
           "Paymob.dll": {
-            "assemblyVersion": "1.1.0.0",
-            "fileVersion": "1.1.0.0"
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
           }
         }
       }
@@ -788,12 +788,12 @@
       "path": "system.text.json/10.0.16",
       "hashPath": "system.text.json.10.0.16.nupkg.sha512"
     },
-    "SENESO.Paymob.Net/1.1.0": {
+    "SENESO.Paymob.Net/2.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Paymob/1.1.0.0": {
+    "Paymob/2.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""

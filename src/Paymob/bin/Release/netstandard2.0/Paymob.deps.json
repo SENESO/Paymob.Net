@@ -7,7 +7,7 @@
   "targets": {
     ".NETStandard,Version=v2.0": {},
     ".NETStandard,Version=v2.0/": {
-      "Paymob/1.1.0": {
+      "Paymob/2.0.0": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16",
           "NETStandard.Library": "2.0.3",
@@ -140,7 +140,7 @@
     }
   },
   "libraries": {
-    "Paymob/1.1.0": {
+    "Paymob/2.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

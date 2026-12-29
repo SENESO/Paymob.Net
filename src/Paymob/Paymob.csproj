@@ -6,7 +6,7 @@
     <Authors>Eslam Ashraf;Github Contributors</Authors>
     <PackageTags>paymob;payments;egypt;gateway;sdk</PackageTags>
     <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
-    <Version>1.1.0</Version>
+    <Version>2.0.0</Version>
     <PackageId>SENESO.Paymob.Net</PackageId>
     <RootNamespace>Paymob</RootNamespace>
     <LangVersion>latest</LangVersion>
@@ -17,7 +17,7 @@
     <PackageProjectUrl>https://github.com/SENESO/Paymob.Net</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageReleaseNotes>Wallet pay requests (PayWithWalletAsync), order inquiry (GetOrderAsync), URL-encoded checkout tokens, fail-fast auth token validation; dependencies updated (System.Text.Json 10.x, Microsoft.Extensions.DependencyInjection.Abstractions 10.x); tests migrated to NUnit 4.</PackageReleaseNotes>
+    <PackageReleaseNotes>2.0.0 (breaking): IntentionRequest.Items is now List&lt;IntentionItem&gt;, carrying amount in cents and a quantity, instead of List&lt;OrderItem&gt; - build the new item type where you set Items. Everything else in the API is unchanged or additive.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

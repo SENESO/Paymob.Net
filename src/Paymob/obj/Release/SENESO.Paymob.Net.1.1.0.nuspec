@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SENESO.Paymob.Net</id>
+    <version>1.1.0</version>
+    <authors>Eslam Ashraf,Github Contributors</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>icon.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/SENESO/Paymob.Net</projectUrl>
+    <description>The missing .NET SDK for Paymob — Egypt's leading payment gateway. Auth, orders, payment keys, iframe checkout, and HMAC webhook validation.</description>
+    <releaseNotes>Wallet pay requests (PayWithWalletAsync), order inquiry (GetOrderAsync), URL-encoded checkout tokens, fail-fast auth token validation; dependencies updated (System.Text.Json 10.x, Microsoft.Extensions.DependencyInjection.Abstractions 10.x); tests migrated to NUnit 4.</releaseNotes>
+    <tags>paymob payments egypt gateway sdk</tags>
+    <repository type="git" url="https://github.com/SENESO/Paymob.Net" commit="ea9fac563355373a4a96e9256213aa57eb6778f0" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="10.0.16" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="10.0.16" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="10.0.16" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="10.0.16" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/workspace/inv/Paymob.Net/src/Paymob/bin/Release/net8.0/Paymob.dll" target="lib/net8.0/Paymob.dll" />
+    <file src="/workspace/inv/Paymob.Net/src/Paymob/bin/Release/netstandard2.0/Paymob.dll" target="lib/netstandard2.0/Paymob.dll" />
+    <file src="/workspace/inv/Paymob.Net/docs/icon.png" target="icon.png" />
+    <file src="/workspace/inv/Paymob.Net/README.md" target="README.md" />
+  </files>
+</package>
